@@ -1,0 +1,15 @@
+ erro na linha 1: antes do comando function tem que colocar primeiro a async
+
+ erro na linha 2, 8, 13, e 16: Todas estão somente com uma aspa
+
+ erro na linha 1 e 2: o Id na linha 1 esta minúsculo, ja o da linha 2 esta maiúsculo
+
+ erro na linha 13: esta escrito titulo, mas a forma correta e title
+
+ erro: e todos os codigos estao invertidos
+
+ erro na linha 5: faltou colocar o comando await junto com o fetch para esperar a resposta
+
+ erro na linha 16: Catch, colocou a palavra erro, mas nao declarou ela
+ 
+
